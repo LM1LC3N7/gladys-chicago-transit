@@ -55,7 +55,7 @@ test('the store basics; one version in the four places, never pinned', () => {
   assert.equal(manifest.manifest_version, 1);
   assert.equal(manifest.type, 'device');
   assert.match(manifest.version, SEMVER);
-  assert.equal(manifest.version, '0.1.0');
+  assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
   assert.equal(
     manifest.docker_image,
     `ghcr.io/lm1lc3n7/gladys-chicago-transit:${manifest.version}`,
