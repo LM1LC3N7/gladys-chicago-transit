@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 // The three APIs read strictly: their error codes, their lists of one, the
 // live alerts capture; the HTTP layer bounded in size and time.
 
@@ -28,6 +29,8 @@ import {
 } from './helpers/setup.js';
 
 const NOW = CAPTURED_AT;
+
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 test('the URLs: the key in the query string only; a station or a platform', () => {
   const t = new URL(trainUrl('KEY123456', '40380'));
@@ -164,9 +167,9 @@ test('getJson: an honest User-Agent, no redirect followed, statuses sorted', asy
   });
   assert.deepEqual(ok, { ok: true, json: { a: 1 }, serverDate: NOW - (NOW % 1000) });
   assert.equal(init.headers['User-Agent'], USER_AGENT);
-  assert.match(
+  assert.equal(
     USER_AGENT,
-    /^gladys-chicago-transit\/0\.1\.0 \(\+https:\/\/github\.com\/LM1LC3N7\/gladys-chicago-transit\)$/,
+    `gladys-chicago-transit/${pkg.version} (+https://github.com/LM1LC3N7/gladys-chicago-transit)`,
   );
   assert.equal(init.redirect, 'error');
   const status = async (code, headers) =>
