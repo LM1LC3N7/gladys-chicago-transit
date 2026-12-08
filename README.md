@@ -39,3 +39,5 @@ The rules of the project are in [CLAUDE.md](CLAUDE.md), the decisions in
 
 Apache-2.0 for the code of this repository. The test fixtures are CTA data,
 not covered by the Apache License (see the notices).
+
+CTA and its logo are trademarks of Chicago Transit Authority. This integration is unofficial and is not affiliated with, endorsed or sponsored by Chicago Transit Authority.

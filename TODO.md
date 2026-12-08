@@ -92,6 +92,7 @@
 - **/data unreadable**: never overwritten; read again every 10 s on its own timer; once readable, merged on the
   safe side (larger count of the day, later pause, a refusal of memory kept, a refusal of the file lifted only by a
   key the CTA accepted in this process).
+- 2026-12-08 — Logo: forbidden; CTA Trademark Guidelines for Developers https://www.transitchicago.com/developers/branding/ (earlier decision kept: no CTA logo). Holder 'Chicago Transit Authority' as named on the CTA pages.
 
 ## Next patch
 

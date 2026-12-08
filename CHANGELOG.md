@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice added (CTA and its logo)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

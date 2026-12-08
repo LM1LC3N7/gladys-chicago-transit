@@ -30,3 +30,5 @@ from the observed keyless answers.
 
 The only runtime dependency is `@gladysassistant/integration-sdk` (Apache-2.0); its license ships in
 `node_modules/@gladysassistant/integration-sdk/LICENSE` of the image.
+
+CTA and its logo are trademarks of Chicago Transit Authority. This integration is unofficial and is not affiliated with, endorsed or sponsored by Chicago Transit Authority.

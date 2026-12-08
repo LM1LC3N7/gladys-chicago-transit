@@ -123,3 +123,5 @@ The data is used under the
 and the CTA Trademark Guidelines for Developers: revocable, without warranty,
 no CTA logo. Data provided by CTA. Each user reads the APIs with their own
 keys from their own Gladys.
+
+CTA and its logo are trademarks of Chicago Transit Authority. This integration is unofficial and is not affiliated with, endorsed or sponsored by Chicago Transit Authority.
