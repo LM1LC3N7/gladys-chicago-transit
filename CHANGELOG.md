@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Trademark notice added (CTA and its logo)
@@ -43,6 +45,7 @@ the notes of the version's GitHub Release.
   the other stations of its lines (never a closure nor a major alert); a
   station reads its alerts without waiting for Train Tracker.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-chicago-transit/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-chicago-transit/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-chicago-transit/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-chicago-transit/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-chicago-transit/releases/tag/v0.1.1
